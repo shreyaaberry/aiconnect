@@ -34,6 +34,8 @@ chat at it with `mcp="https://tools.example.com/api/mcp"`. Name the site so the 
 ALLOWED_ORIGIN=https://mysite.example npm start
 ```
 
+The server listens on the port that `PORT` names, as hosts such as Railway and Cloud Run set it, and on 7107 without it.
+
 `ALLOWED_ORIGIN` takes several sites separated by commas, or `*` for any site. A preflight from an allowed site
 gets 204 with that site in `Access-Control-Allow-Origin`, the method POST, the request headers the preflight
 names, `Access-Control-Max-Age: 600`, and `mcp-session-id` exposed. The client of the MCP revision of 28 July
