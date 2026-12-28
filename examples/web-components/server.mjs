@@ -13,7 +13,8 @@ import { BOOK_TOOLS, SEARCH_BOOKS, searchBooks } from './catalog.mjs';
 import { prepareMcp } from './cors.mjs';
 import { serveDiscovery } from './discovery.mjs';
 
-const PORT = 7107;
+// A host such as Railway or Cloud Run names the port in PORT.
+const PORT = Number(process.env.PORT) || 7107;
 // The sites that may call this server from another origin, separated by commas, or *. Empty while the page and the
 // server share one origin.
 const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN ?? '';
